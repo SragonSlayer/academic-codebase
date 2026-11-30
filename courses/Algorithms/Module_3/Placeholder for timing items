@@ -1,0 +1,54 @@
+    # def test_StressTesting(self):
+    #     # testing with d = {2,3,4}, and n = {10^4, 5*10^4, 10^5} of random integer arrays
+    #     import random
+    #     import time
+    #     # Randomm Arrays for stress testing
+    #     print("Random Arrays for comparison")
+    #     for d in [2, 3, 4]:
+    #         for n in [10**4, 5*10**4, 10**5]:
+    #             # For each run, display time taken and average across 5 iterations
+    #             avg_time = 0
+    #             for iteration in range(5):  # Run 5 iterations for each combination of d and n
+    #                 timestamp = time.time()
+
+    #                 arr = [random.randint(0, 1000000) for _ in range(n)]
+    #                 sorted_arr = sorted(arr)
+    #                 self.assertEqual(dHeapSort(arr.copy(), d), sorted_arr)
+    #                 iteration_time = time.time() - timestamp
+    #                 avg_time += iteration_time
+
+    #             print(f"{d},{n},{avg_time / 5:.4f}")
+
+    #     print("Sorted Arrays for comparison")
+    #     # Sorted Arrays for comparison
+    #     for d in [2, 3, 4]:
+    #         for n in [10**4, 5*10**4, 10**5]:
+    #             # For each run, display time taken and average across 5 iterations
+    #             avg_time = 0
+    #             for iteration in range(5):  # Run 5 iterations for each combination of d and n
+    #                 timestamp = time.time()
+
+    #                 arr = [random.randint(0, 1000000) for _ in range(n)]
+    #                 sorted_arr = sorted(arr)
+    #                 self.assertEqual(dHeapSort(arr.copy(), d), sorted_arr)
+    #                 iteration_time = time.time() - timestamp
+    #                 avg_time += iteration_time
+
+    #             print(f"{d},{n},{avg_time / 5:.4f}")
+
+    #     # Reverse Sorted Arrays for comparison
+    #     print("Reverse Sorted Arrays for comparison")
+    #     for d in [2, 3, 4]:
+    #         for n in [10**4, 5*10**4, 10**5]:
+    #             # For each run, display time taken and average across 5 iterations
+    #             avg_time = 0
+    #             for iteration in range(5):  # Run 5 iterations for each combination of d and n
+    #                 timestamp = time.time()
+
+    #                 arr = [random.randint(0, 1000000) for _ in range(n)]
+    #                 sorted_arr = sorted(arr)
+    #                 self.assertEqual(dHeapSort(arr.copy(), d), sorted_arr)
+    #                 iteration_time = time.time() - timestamp
+    #                 avg_time += iteration_time
+
+    #             print(f"{d},{n},{avg_time / 5:.4f}")

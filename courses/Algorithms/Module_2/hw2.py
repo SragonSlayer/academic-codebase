@@ -64,7 +64,7 @@ class Testing(unittest.TestCase):
 
             expected = sorted(A)[b - 1::b][:k]
             result = rank_smallest(A, b, k)
-            self.assertEqual(result, expected)   
+            self.assertEqual(result, expected)
 
 
 if __name__ == "__main__":
